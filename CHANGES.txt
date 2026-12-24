@@ -1,0 +1,13 @@
+﻿Ga Dance PC 1.2.0, www70, 2026-12-22
+Chinese and English converter UI, persistent language selection and localized guides. Based on 1.0. The original package reader, converter, updater and runtime are unchanged. No game files, firmware or keys are bundled.
+
+Ga Dance PC, Windows community build, www70, 2026-12-21
+SwitchRecomp by MZ Labs. Based on Switch2Recomp 0.4.1.
+AGPL v3 and the additional terms of engine/NOTICE.txt. See engine/LICENSE.txt. No warranty.
+GaDance.cs is a new Windows front end. The unchanged upstream tool splash is decoded from engine/tool/splash_img.h. The game runtime keeps its own startup screen.
+Local changes include Joy-Con motion and vibration, recovery, Win32 HOME UI for local collectibles, keyboard configuration, video and audio pacing, GPU and synchronization fixes and DLL linking. Modified runtime files have date headers. The app directory contains the installer, update logic and the C# package reader. No games or key files included.
+Dependencies: LibHac (MIT), .NET runtime (dotnet/LICENSE.txt and ThirdPartyNotices.txt), CPython (python/LICENSE.txt), SDL2 and MinGW winpthreads (support), libvpx, libopus and texture decoders (engine/runtime). GCC is acquired separately. Only components needed for the Windows OpenGL build are bundled. Upstream README describes additional platforms and tools not shipped here.
+
+Build from the exported archive on Windows x64. Build.ps1 compiles GaDance.cs with the system .NET Framework compiler and packages this directory. Rebuild.ps1 rebuilds the Windows runtime, launcher and Package.dll first. It needs 64-bit MinGW-w64 GCC with g++ and the .NET 10 SDK. The .NET 10 reference binaries and LibHac.dll are included. Use a clean exported tree, not a local cache or game directory. Do not bundle keys, games or compiled game modules.
+
+Compact distribution: omitted unused .NET assemblies and native diagnostic components. Application code, license files, runtime and compiler workflow unchanged.

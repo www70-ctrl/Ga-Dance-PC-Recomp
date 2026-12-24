@@ -1,4 +1,7 @@
-﻿Ga Dance PC 1.2.0, www70, 2026-12-22
+﻿Ga Dance PC 1.2.1, www70, 2026-12-24
+Rebuilt the Windows runtime. Prepare the HOME panel at startup, reuse the window and provide a fallback if window creation fails. Added Windows error diagnostics.
+
+Ga Dance PC 1.2.0, www70, 2026-12-22
 Chinese and English converter UI, persistent language selection and localized guides. Based on 1.0. The original package reader, converter, updater and runtime are unchanged. No game files, firmware or keys are bundled.
 
 Ga Dance PC, Windows community build, www70, 2026-12-21

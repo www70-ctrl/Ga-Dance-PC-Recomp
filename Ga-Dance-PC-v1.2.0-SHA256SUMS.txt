@@ -1,2 +1,0 @@
-c0a4dff5a58d37c2f5a49d653762c4bdfce797aeb1a5ce0131d878e0454ff9fa  Ga-Dance-PC-v1.2.0-win-x64.zip
-36f70807ef97bc5da01ef8487c18570479fce57fd8efa5001605cc6ad924f806  Ga-Dance-PC-v1.2.0-source.zip

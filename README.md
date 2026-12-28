@@ -6,7 +6,7 @@
 
 **Ga Dance PC 是一款《舞力全开》静态重编译（Recomp）工具。它把支持的 Switch 版游戏编译成 Windows x64 原生程序，让你在电脑上用右 Joy-Con 跳舞。**
 
-**v1.2.1 · Windows x64 · www70** · [下载最新版](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/latest)
+**v1.2.1 · Windows x64 · www70** · [下载图标版](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/download/v1.2.1/Ga-Dance-PC-v1.2.1-Icon-win-x64.zip)
 
 大家好，我是 www70。我自己已经在电脑上跳了好一阵子，想把这套工具也分享给大家。谢谢社区里一直愿意分享经验和反馈问题的朋友！
 
@@ -14,7 +14,7 @@
 
 ### 怎么用
 
-1. 在 Releases 下载 `Ga-Dance-PC-v1.2.1-win-x64.zip`，解压后打开 `Ga Dance PC.exe`。右上角可以切换中英文。
+1. 在 Releases 下载 `Ga-Dance-PC-v1.2.1-Icon-win-x64.zip`，解压后打开 `Ga Dance PC.exe`。右上角可以切换中英文。
 2. 选择你有权使用的 NSP、自备的本机密钥文件和输出目录，点「检查文件」。如果选择的是单独的更新包，还需要配套的完整基础包。
 3. 确认磁盘空间后开始转换。第一次编译需要 MinGW-w64 GCC，可以选择本机编译器，或确认后由工具下载。完成后点「启动游戏」。
 

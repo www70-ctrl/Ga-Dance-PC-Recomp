@@ -1,11 +1,10 @@
 # Ga Dance PC Recomp
 
+**简体中文** | [English](README.en.md)
+
 **Ga Dance PC 是一款《舞力全开》静态重编译（Recomp）工具。它把支持的 Switch 版游戏编译成 Windows x64 原生程序，让你在电脑上用右 Joy-Con 跳舞。**
 
-**Ga Dance PC is a static recompilation (Recomp) tool for Just Dance. It turns supported Nintendo Switch titles into native Windows x64 programs so you can dance on PC with a right Joy-Con.**
-
-**v1.2.1 · Windows x64 · www70**  
-[下载 / Download](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/latest) · [English](#english)
+**v1.2.1 · Windows x64 · www70** · [下载最新版](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/latest)
 
 大家好，我是 www70。我自己已经在电脑上跳了好一阵子，想把这套工具也分享给大家。谢谢社区里一直愿意分享经验和反馈问题的朋友！
 
@@ -23,34 +22,12 @@
 
 想改工具的朋友可以点「导出源码」，也可以下载同版本源码包。欢迎提建议、提交修改。反馈问题时请附上系统版本、手柄型号和复现步骤，记得隐藏私人路径。
 
-## English
-
-Hi, I’m www70. I’ve been playing on my PC for a while and wanted to share the tool I use. Thanks to everyone in the community who shared what they learned and helped track down issues!
-
-The tool statically recompiles ARM64 game code to x64 on your PC and renders graphics with OpenGL. The runtime emulates some system services. No games or keys are included. Select the same output folder to check for updates or roll back to the previous version.
-
-### Getting started
-
-1. Download `Ga-Dance-PC-v1.2.1-win-x64.zip` from Releases, extract it and run `Ga Dance PC.exe`. The language switch is in the top right.
-2. Select an NSP you’re authorized to use, your own local key file and an output folder. Click **Check files**. A standalone update also needs the matching full base package.
-3. Review the disk space and select **Convert**. The first build requires MinGW-w64 GCC. You can select a local compiler or approve a download. When the build finishes, select **Launch**.
-
-![Ga Dance PC English interface](images/en.png)
-
-Only the `0100EE2188AA8000` title family is supported. Requires Windows x64, .NET Framework 4.8 and OpenGL 4.3 or later. Back up saves before updating. Version 1.2.1 addresses a HOME menu window creation failure on some PCs. The fix is included in fresh builds. Updating game data alone may leave an older runtime in place.
-
-To make changes, click **Export source** or download the matching source archive. Contributions are welcome. For bug reports, include your Windows version, controller model and steps to reproduce. Remove private paths from logs first.
-
-## 许可与致谢 / License and credits
+## 许可与致谢
 
 **SwitchRecomp by MZ Labs**
 
 非官方社区工具，与 Nintendo 或 Ubisoft 无隶属关系。不附带游戏、密钥、固件或存档，请勿上传这些内容或转换后的游戏文件。工具未签名，请保持系统安全功能开启。
 
-Unofficial community project, unaffiliated with Nintendo or Ubisoft. No games, keys, firmware or saves are included. Please don’t upload these files or converted game builds. The tool is unsigned. Keep system security enabled.
-
-[GNU AGPL v3](LICENSE.txt) · [附加条款 / Additional terms](NOTICE.txt) · [修改记录 / Changes](CHANGES.txt)
+[GNU AGPL v3](LICENSE.txt) · [附加条款](NOTICE.txt) · [修改记录](CHANGES.txt)
 
 分享修改版请标明改动和日期，保留原启动画面、署名和许可，并提供对应源码。第三方组件沿用各自许可。
-
-When redistributing modified versions, document your changes and dates, retain the original startup screens, credits and notices, and provide corresponding source. Third-party components retain their own licenses. Provided without warranty.

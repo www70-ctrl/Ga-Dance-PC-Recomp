@@ -38,6 +38,8 @@
 
 如果 Ga Dance PC 让你在家多跳了几首歌，欢迎请我喝杯咖啡。工具免费，支持随心。谢谢你来跳舞！
 
+**[☕ 通过 Ko-fi 支持我](https://ko-fi.com/www70)**
+
 <details>
 <summary><strong>展开收款码 · Alipay / WeChat Pay</strong></summary>
 

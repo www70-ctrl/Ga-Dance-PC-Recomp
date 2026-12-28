@@ -38,6 +38,8 @@ When redistributing modified versions, document your changes and dates, retain t
 
 If Ga Dance PC got you dancing to a few more songs at home, you are welcome to buy me a coffee. The tool is free, and tips are entirely optional. Thanks for dancing!
 
+**[☕ Support me on Ko-fi](https://ko-fi.com/www70)**
+
 <details>
 <summary><strong>Show QR codes · Alipay / WeChat Pay</strong></summary>
 

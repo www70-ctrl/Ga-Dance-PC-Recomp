@@ -1,11 +1,11 @@
-# Ga Dance PC
+# Ga Dance PC Recomp
 
-**Ga Dance PC 能把支持的 Switch 版《舞力全开》转换成 Windows x64 原生程序，让你在电脑上用右 Joy-Con 跳舞。**
+**Ga Dance PC 是一款《舞力全开》静态重编译（Recomp）工具。它把支持的 Switch 版游戏编译成 Windows x64 原生程序，让你在电脑上用右 Joy-Con 跳舞。**
 
-**Ga Dance PC turns supported Nintendo Switch versions of Just Dance into native Windows x64 programs so you can dance on PC with a right Joy-Con.**
+**Ga Dance PC is a static recompilation (Recomp) tool for Just Dance. It turns supported Nintendo Switch titles into native Windows x64 programs so you can dance on PC with a right Joy-Con.**
 
 **v1.2.1 · Windows x64 · www70**  
-[下载 / Download](https://github.com/www70-ctrl/Ga-Dance-PC/releases/latest) · [English](#english)
+[下载 / Download](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/latest) · [English](#english)
 
 大家好，我是 www70。我自己已经在电脑上跳了好一阵子，想把这套工具也分享给大家。谢谢社区里一直愿意分享经验和反馈问题的朋友！
 

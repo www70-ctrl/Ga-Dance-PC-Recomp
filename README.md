@@ -1,11 +1,15 @@
 # Ga Dance PC
 
+**Ga Dance PC 能把支持的 Switch 版《舞力全开》转换成 Windows x64 原生程序，让你在电脑上用右 Joy-Con 跳舞。**
+
+**Ga Dance PC turns supported Nintendo Switch versions of Just Dance into native Windows x64 programs so you can dance on PC with a right Joy-Con.**
+
 **v1.2.1 · Windows x64 · www70**  
 [下载 / Download](https://github.com/www70-ctrl/Ga-Dance-PC/releases/latest) · [English](#english)
 
 大家好，我是 www70。我自己已经在电脑上跳了好一阵子，想把这套工具也分享给大家。谢谢社区里一直愿意分享经验和反馈问题的朋友！
 
-Ga Dance PC 可以把支持的《舞力全开》游戏程序重新编译成 Windows x64 模块，用右 Joy-Con 玩体感。以后换了新版游戏包，可以选回原来的输出目录检查更新，也能回退到上一版。部分系统服务仍由运行时模拟。
+工具在本机将 ARM64 游戏代码静态重编译为 x64 代码，使用 OpenGL 渲染画面。部分系统服务仍由运行时模拟。工具不附带游戏或密钥。更新时选回原输出目录即可检查变动，也可以回退到上一版。
 
 ### 怎么用
 
@@ -23,7 +27,7 @@ Ga Dance PC 可以把支持的《舞力全开》游戏程序重新编译成 Wind
 
 Hi, I’m www70. I’ve been playing on my PC for a while and wanted to share the tool I use. Thanks to everyone in the community who shared what they learned and helped track down issues!
 
-Ga Dance PC recompiles compatible Just Dance program code into a Windows x64 module and supports motion input with a right Joy-Con. Some system services are still emulated. For updates, select the same output folder. You can also roll back to the previous version.
+The tool statically recompiles ARM64 game code to x64 on your PC and renders graphics with OpenGL. The runtime emulates some system services. No games or keys are included. Select the same output folder to check for updates or roll back to the previous version.
 
 ### Getting started
 

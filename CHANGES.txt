@@ -1,3 +1,9 @@
+Ga Dance PC 1.3.1 · www70 · 2026-12-28
+SwitchRecomp by MZ Labs
+
+- Added a bilingual GitHub button to the converter. If the default browser cannot open, the log shows the project URL for copying.
+- The runtime is unchanged from v1.3.0. Existing v1.3.0 users only need to replace Ga Dance PC.exe.
+
 Ga Dance PC 1.3.0 · www70 · 2026-12-28
 SwitchRecomp by MZ Labs
 

@@ -6,7 +6,7 @@
 
 **Ga Dance PC is a static recompilation (Recomp) tool for Just Dance. It turns supported Nintendo Switch titles into native Windows x64 programs so you can dance on PC with either Joy-Con or play locally with a friend using one each.**
 
-**v1.3.0 · Windows x64 · www70** · [Download for Windows](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/download/v1.3.0/Ga-Dance-PC-v1.3.0-win-x64.zip) · [Full source package](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/download/v1.3.0/Ga-Dance-PC-v1.3.0-source.zip) · [SHA-256](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/download/v1.3.0/Ga-Dance-PC-v1.3.0-SHA256SUMS.txt)
+**v1.3.1 · Windows x64 · www70** · [Download for Windows](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/download/v1.3.1/Ga-Dance-PC-v1.3.1-win-x64.zip) · [Full source package](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/download/v1.3.1/Ga-Dance-PC-v1.3.1-source.zip) · [SHA-256](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/download/v1.3.1/Ga-Dance-PC-v1.3.1-SHA256SUMS.txt)
 
 Hi, I’m www70. I’ve been playing on my PC for a while and wanted to share the tool I use. Thanks to everyone in the community who shared what they learned and helped track down issues!
 
@@ -14,13 +14,15 @@ The tool statically recompiles ARM64 game code to x64 on your PC and renders gra
 
 ### Getting started
 
-1. Download `Ga-Dance-PC-v1.3.0-win-x64.zip` from Releases, extract it and run `Ga Dance PC.exe`. The language switch is in the top right.
+1. Download `Ga-Dance-PC-v1.3.1-win-x64.zip` from Releases, extract it and run `Ga Dance PC.exe`. The language switch is in the top right. Click **GitHub repo** in the top right to open the project in your default browser.
 2. Select an NSP you’re authorized to use, your own local key file and an output folder. Click **Check files**. A standalone update also needs the matching full base package.
 3. Review the disk space and select **Convert**. The first build requires MinGW-w64 GCC. You can select a local compiler or approve a download. When the build finishes, select **Launch**.
 
 ![Ga Dance PC English interface](images/en.png)
 
 Only the `0100EE2188AA8000` title family is supported. Requires Windows x64, .NET Framework 4.8 and OpenGL 4.3 or later. Back up saves before updating.
+
+**Upgrading from v1.3.0** only requires closing the converter and replacing `Ga Dance PC.exe`. The runtime is unchanged. You can keep your existing game installation.
 
 ### Playing with Joy-Con
 

@@ -1,4 +1,16 @@
-﻿Ga Dance PC 1.2.1, www70, 2026-12-24
+Ga Dance PC 1.3.0 · www70 · 2026-12-28
+SwitchRecomp by MZ Labs
+
+- Added two independent Joy-Con inputs on Windows, with separate motion, button and rumble state. Either side can lead. Use HOME or Capture to swap players.
+- Fixed video buffer lifetime across channel closes and temporary unmaps. Separated VP9 state for overlapping video streams.
+- Kept three previous session logs and added diagnostics for video offsets and short reads.
+- Updated the bilingual guides. Existing v1.2.1 installations can replace the inner runtime using the steps in either guide. The converter's package reader and game data updater are unchanged.
+- A reported crash at the start of a song in two-player mode remains under investigation.
+
+Ga Dance PC 1.2.1 icon edition, www70, 2026-12-28
+Updated the Windows icon and converter header. No runtime changes.
+
+Ga Dance PC 1.2.1, www70, 2026-12-24
 Rebuilt the Windows runtime. Prepare the HOME panel at startup, reuse the window and provide a fallback if window creation fails. Added Windows error diagnostics.
 
 Ga Dance PC 1.2.0, www70, 2026-12-22

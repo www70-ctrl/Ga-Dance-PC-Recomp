@@ -6,7 +6,7 @@
 
 **Ga Dance PC is a static recompilation (Recomp) tool for Just Dance. It turns supported Nintendo Switch titles into native Windows x64 programs so you can dance on PC with a right Joy-Con.**
 
-**v1.2.1 · Windows x64 · www70** · [Download latest release](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/latest)
+**v1.2.1 · Windows x64 · www70** · [Download Icon Edition](https://github.com/www70-ctrl/Ga-Dance-PC-Recomp/releases/download/v1.2.1/Ga-Dance-PC-v1.2.1-Icon-win-x64.zip)
 
 Hi, I’m www70. I’ve been playing on my PC for a while and wanted to share the tool I use. Thanks to everyone in the community who shared what they learned and helped track down issues!
 
@@ -14,7 +14,7 @@ The tool statically recompiles ARM64 game code to x64 on your PC and renders gra
 
 ### Getting started
 
-1. Download `Ga-Dance-PC-v1.2.1-win-x64.zip` from Releases, extract it and run `Ga Dance PC.exe`. The language switch is in the top right.
+1. Download `Ga-Dance-PC-v1.2.1-Icon-win-x64.zip` from Releases, extract it and run `Ga Dance PC.exe`. The language switch is in the top right.
 2. Select an NSP you’re authorized to use, your own local key file and an output folder. Click **Check files**. A standalone update also needs the matching full base package.
 3. Review the disk space and select **Convert**. The first build requires MinGW-w64 GCC. You can select a local compiler or approve a download. When the build finishes, select **Launch**.
 

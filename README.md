@@ -1,4 +1,6 @@
-# Ga Dance PC Recomp
+<p align="center"><img src="images/icon.png" width="104" height="104" alt="Ga Dance PC"></p>
+
+<h1 align="center">Ga Dance PC Recomp</h1>
 
 **简体中文** | [English](README.en.md)
 

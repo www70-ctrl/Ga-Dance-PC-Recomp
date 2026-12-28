@@ -31,3 +31,19 @@ Unofficial community project, unaffiliated with Nintendo or Ubisoft. No games, k
 [GNU AGPL v3](LICENSE.txt) · [Additional terms](NOTICE.txt) · [Changes](CHANGES.txt)
 
 When redistributing modified versions, document your changes and dates, retain the original startup screens, credits and notices, and provide corresponding source. Third-party components retain their own licenses. Provided without warranty.
+
+---
+
+## ☕ Buy Me a Coffee
+
+If Ga Dance PC got you dancing to a few more songs at home, you are welcome to buy me a coffee. The tool is free, and tips are entirely optional. Thanks for dancing!
+
+<details>
+<summary><strong>Show QR codes · Alipay / WeChat Pay</strong></summary>
+
+<p align="center">
+  <img src="images/Alipay-card.png" alt="Alipay" width="42%" /> &nbsp;
+  <img src="images/WeChat-Pay-card.png" alt="WeChat Pay" width="42%" />
+</p>
+
+</details>

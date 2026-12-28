@@ -31,3 +31,19 @@
 [GNU AGPL v3](LICENSE.txt) · [附加条款](NOTICE.txt) · [修改记录](CHANGES.txt)
 
 分享修改版请标明改动和日期，保留原启动画面、署名和许可，并提供对应源码。第三方组件沿用各自许可。
+
+---
+
+## ☕ 请我喝杯咖啡
+
+如果 Ga Dance PC 让你在家多跳了几首歌，欢迎请我喝杯咖啡。工具免费，支持随心。谢谢你来跳舞！
+
+<details>
+<summary><strong>展开收款码 · Alipay / WeChat Pay</strong></summary>
+
+<p align="center">
+  <img src="images/Alipay-card.png" alt="Alipay" width="42%" /> &nbsp;
+  <img src="images/WeChat-Pay-card.png" alt="WeChat Pay" width="42%" />
+</p>
+
+</details>
